@@ -11,7 +11,7 @@ body {
   display: flex; justify-content: space-between; align-items: center; gap: 20px;
 }
 .brand { color: white; text-decoration: none; font-weight: bold; font-size: 18px; }
-.back-link { color: #57749C; text-decoration: none; font-size: 14px; }
+.back-link { color: #174485; text-decoration: none; font-size: 14px; }
 .back-link:hover, .footer a:hover { text-decoration: underline; }
 .hero { max-width: 850px; margin: auto; text-align: center; padding: 65px 15px 75px; }
 .eyebrow { display: inline-block; color: #bfdbfe; font-size: 12px; font-weight: bold; letter-spacing: 2px; margin-bottom: 12px; }
